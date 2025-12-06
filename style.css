@@ -1,0 +1,127 @@
+@charset "UTF-8";
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Sansita+Swashed:wght@300..900&display=swap");
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #1F2937;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  height: 15vh;
+}
+header .btnAdote {
+  background-color: #F97415;
+  color: #ffffff;
+  padding: 1rem;
+  font-size: 1.25rem;
+  border-radius: 10px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+}
+
+article {
+  display: flex;
+  justify-content: space-evenly;
+  height: 50vh;
+  border-radius: 30px;
+}
+article .infoPet {
+  width: 35%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+}
+article .infoPet #nomeDoPet {
+  color: #f97415;
+  font-size: 3.75rem;
+}
+article .infoPet #descricao {
+  font-size: 1.5rem;
+}
+article .infoPet #fotoGrande {
+  width: 50%;
+  border: 20px;
+}
+
+.galeria {
+  display: flex;
+  justify-content: center;
+  padding: 5%;
+}
+
+.secAdotar {
+  background-color: #F59F0A;
+  text-align: center;
+  padding-top: 10px;
+  font-family: "inter", sans-serif;
+  height: 65vh;
+  color: #fff;
+}
+
+h2 {
+  font-size: 1.5rem;
+  font-style: bold;
+}
+
+p {
+  padding-top: 10px;
+  font-weight: 500;
+  font-size: medium;
+}
+
+/* Labels */
+label {
+  font-weight: bold;
+  color: #fff;
+  display: block;
+  margin: 15px 0 5px;
+}
+
+/* Inputs */
+input[type=text],
+input[type=email],
+input[type=tel] {
+  width: 25%;
+  padding: 5px;
+  border: none;
+  border-radius: 5px;
+}
+
+/* Botão */
+button {
+  background-color: #f25c05;
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 20px;
+  width: 20%;
+}
+
+:hover button {
+  color: #070707;
+}
+
+footer {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #9299a4;
+  font-size: 1rem;
+  font-family: "poppins", sans-serif;
+  font-weight: 600;
+}
+
+.copyright {
+  text-align: center;
+  background-color: #717a89;
+  font-family: "poppins", sans-serif;
+  font-weight: 400;
+}/*# sourceMappingURL=style.css.map */
